@@ -10,15 +10,18 @@
   <img src="https://img.shields.io/badge/JWT-Auth-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" />
 </p>
 
----
 
 ##  Overview
 
 **MateX** is a full-stack web application designed to streamline the homework workflow between teachers and students. It provides a clean, role-based platform where teachers can create homework, attach exercises (with optional images), assign work to students, and track delivery status — while students can view their assignments, submit answers with text and file uploads, and track their progress.
 
 The platform implements a **scalable role-based authorization model** (OWNER → TEACHER → STUDENT) secured with **JWT authentication**, with no public registration — all accounts are created exclusively by the platform owner.
+<p align="center">
+  <b>This project is split into two repositories:</b><br>
+  <a href="https://github.com/Aris50/matex-api.git">Backend (Spring Boot)</a> &nbsp;|&nbsp;
+  <a href="https://github.com/Aris50/matex-fe.git">Frontend (Angular)</a>
+</p>
 
----
 
 ##  Key Features
 
@@ -334,5 +337,4 @@ matex/
 - [ ] Deployment — Docker multi-stage build for production, CI/CD pipeline
 
 ---
-
 
